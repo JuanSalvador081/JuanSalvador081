@@ -41,8 +41,7 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JuanSalvador081&show_icons=true&theme=radium&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanSalvador081&layout=compact&theme=radium&hide_border=true" alt="Top Languages" width="48%" />
+  <img src="https://streak-stats.demolab.com/?user=JuanSalvador081&theme=radium&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
