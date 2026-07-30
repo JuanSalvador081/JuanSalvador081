@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hola, soy [Tu Nombre] 👋</h1>
+  <h1>Hola, soy Juan Salvador Londoño Cortés </h1>
   <h3>Junior Data Engineer & AI Developer | Estudiante de Ciencias de la Computación</h3>
   
   <p>
@@ -9,7 +9,7 @@
 
 ---
 
-### 🛠️ Tech Stack & Herramientas
+### Tech Stack & Herramientas
 
 <div align="center">
   <a href="https://skillicons.dev">
@@ -41,8 +41,8 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO_AQUI&show_icons=true&theme=radium&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO_AQUI&layout=compact&theme=radium&hide_border=true" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=JuanSalvador081&show_icons=true&theme=radium&hide_border=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanSalvador081&layout=compact&theme=radium&hide_border=true" alt="Top Languages" width="48%" />
 </div>
 
 ---
